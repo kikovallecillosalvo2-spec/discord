@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>de kiko para sara</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Hojas de Estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor de Confeti -->
+    <div id="confetti-container"></div>
+
+    <main class="main-container">
+        <!-- GIFs flotantes fuera de la tarjeta -->
+        <img src="pibble.gif" alt="Pibble Left" class="bg-gif gif-left">
+
+        <!-- Tarjeta de Propuesta -->
+        <section class="card" id="proposal-card">
+            <div class="card-body">
+                <h1>wassup beautiful</h1>
+                <div class="image-container">
+                    <img src="bob.png" alt="Bob Esponja" class="header-image">
+                </div>
+                <p class="question">¿Crees que con esto se puede llegar a los 100 laiks y hacer llamada insana?</p>
+                <p class="dedication">para sara de k0cck super currao de andalucia</p>
+            </div>
+            <div class="btn-group">
+                <button id="btn-yes" class="btn btn-yes">chipirili</button>
+                <button id="btn-no" class="btn btn-no">ñoporolo</button>
+            </div>
+        </section>
+
+        <!-- Tarjeta de Éxito (Oculta al principio) -->
+        <section class="card success-card" id="success-card" style="display: none;">
+            <div class="image-container animate-bounce">
+                <img src="squidgame.gif" alt="Squid Game" class="header-image">
+            </div>
+            <div class="card-body">
+                <h2>vamos joder...</h2>
+                <p class="success-message">Porfavor avisame estoy super emocionado por tener una conversacion contigo HMU PLS</p>
+                
+                <!-- Tag de Discord para copiar -->
+                <div class="discord-box">
+                    <span class="discord-label">Mi usuario de Discord:</span>
+                    <div class="discord-tag-container">
+                        <!-- CAMBIA ESTE USUARIO POR EL TUYO -->
+                        <span class="discord-tag" id="discord-username">metalpollas</span>
+                        <button class="btn-copy" id="btn-copy" title="Copiar usuario">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#ffffff"><path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0-33-23.5-56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z"/></svg>
+                        </button>
+                    </div>
+                    <span class="copied-tooltip" id="copied-tooltip">¡Copiado!</span>
+                </div>
+            </div>
+            <div class="success-footer">
+                <!-- Enlace directo a abrir Discord si lo desea -->
+                <a href="https://discord.com/channels/@me" target="_blank" class="btn btn-discord">aceptame la puta soli desde aqui pls...</a>
+            </div>
+        </section>
+        <!-- GIFs flotantes fuera de la tarjeta -->
+        <img src="pibble.gif" alt="Pibble Right" class="bg-gif gif-right">
+    </main>
+
+    <!-- Script de lógica interactiva -->
+    <script src="script.js"></script>
+</body>
+</html>
